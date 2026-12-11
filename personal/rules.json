@@ -117,7 +117,7 @@
       "type": "DOMAIN-SUFFIX",
       "policy": "ai",
       "value": "muse.ai",
-      "note": "",
+      "note": "Meta Muse iOS",
       "id": "ffff6248-2193-4310-a368-0be9ab8269fb",
       "enabled": true,
       "targets": {
@@ -125,15 +125,212 @@
       }
     },
     {
-      "type": "DOMAIN-KEYWORD",
-      "policy": "proxy",
-      "value": "meta",
-      "note": "",
-      "id": "a4d0770e-57d2-4a17-873b-2c899c16b16b",
-      "enabled": true,
-      "targets": {
-        "mihomo": "proxy"
-      }
+      "type": "DOMAIN-SUFFIX",
+      "policy": "ai",
+      "value": "museai.com",
+      "note": "Meta Muse iOS",
+      "id": "1d4b9f60-8b2a-4c3e-9a11-7e50d21c0101",
+      "enabled": true
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "policy": "ai",
+      "value": "metaaivm.com",
+      "note": "Meta Muse iOS",
+      "id": "2e5ca071-9c3b-4d4f-8b22-8f61e32d0202",
+      "enabled": true
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "policy": "ai",
+      "value": "meta.ai",
+      "note": "Meta Muse iOS",
+      "id": "3f6db182-ad4c-4e50-9c33-9a72f43e0303",
+      "enabled": true
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "policy": "ai",
+      "value": "metaaiusercontent.com",
+      "note": "Meta Muse iOS",
+      "id": "4a7ec293-be5d-4f61-ad44-ab83a54f0404",
+      "enabled": true
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "policy": "ai",
+      "value": "ecto1.ai",
+      "note": "Meta Muse iOS",
+      "id": "5b8fd3a4-cf6e-4a72-be55-bc94b65a0505",
+      "enabled": true
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "policy": "ai",
+      "value": "ecto1usercontent.com",
+      "note": "Meta Muse iOS",
+      "id": "6c9ae4b5-d07f-4b83-cf66-cda5c76b0606",
+      "enabled": true
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "policy": "ai",
+      "value": "ai.meta.com",
+      "note": "Meta Muse iOS",
+      "id": "7daf05c6-e180-4c94-d077-deb6d87c0707",
+      "enabled": true
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "policy": "ai",
+      "value": "aidemos.meta.com",
+      "note": "Meta Muse iOS",
+      "id": "8eb016d7-f291-4da5-e188-efc7e98d0808",
+      "enabled": true
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "policy": "ai",
+      "value": "customer.prod.willow606.com",
+      "note": "Meta Muse iOS",
+      "id": "9fc127e8-03a2-4eb6-f299-f0d8fa9e0909",
+      "enabled": true
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "policy": "ai",
+      "value": "meta-agents-apps.workers.dev",
+      "note": "Meta Muse iOS",
+      "id": "a0d238f9-14b3-4fc7-83aa-01e90baf1010",
+      "enabled": true
+    },
+    {
+      "type": "DOMAIN",
+      "policy": "ai",
+      "value": "node.hatch.one",
+      "note": "Meta Muse iOS",
+      "id": "b1e3490a-25c4-4ad8-94bb-12fa1cb01111",
+      "enabled": true
+    },
+    {
+      "type": "DOMAIN",
+      "policy": "ai",
+      "value": "auth.meta.com",
+      "note": "Meta Muse iOS",
+      "id": "c2f45a1b-36d5-4be9-a5cc-230b2dc11212",
+      "enabled": true
+    },
+    {
+      "type": "DOMAIN",
+      "policy": "ai",
+      "value": "accountscenter.meta.com",
+      "note": "Meta Muse iOS",
+      "id": "d3056b2c-47e6-4cfa-b6dd-341c3ed21313",
+      "enabled": true
+    },
+    {
+      "type": "DOMAIN",
+      "policy": "ai",
+      "value": "ar-genai.graph.meta.com",
+      "note": "Meta Muse iOS",
+      "id": "e4167c3d-58f7-4d0b-87ee-452d4fe31414",
+      "enabled": true
+    },
+    {
+      "type": "DOMAIN",
+      "policy": "ai",
+      "value": "imagine.meta.com",
+      "note": "Meta Muse iOS",
+      "id": "f5278d4e-6908-4e1c-98ff-563e50f41515",
+      "enabled": true
+    },
+    {
+      "type": "DOMAIN",
+      "policy": "ai",
+      "value": "meta.graph.meta.com",
+      "note": "Meta Muse iOS",
+      "id": "06389e5f-7a19-4f2d-a900-674f61051616",
+      "enabled": true
+    },
+    {
+      "type": "DOMAIN",
+      "policy": "ai",
+      "value": "genai-hatch-realtime.facebook.com",
+      "note": "Meta Muse iOS",
+      "id": "1749af60-8b2a-403e-ba11-785072161717",
+      "enabled": true
+    },
+    {
+      "type": "DOMAIN",
+      "policy": "ai",
+      "value": "meta-ai-realtime.facebook.com",
+      "note": "Meta Muse iOS",
+      "id": "285ab071-9c3b-414f-8b22-896183271818",
+      "enabled": true
+    },
+    {
+      "type": "DOMAIN",
+      "policy": "ai",
+      "value": "shortwave.facebook.com",
+      "note": "Meta Muse iOS",
+      "id": "396bc182-ad4c-4250-9c33-9a7294381919",
+      "enabled": true
+    },
+    {
+      "type": "DOMAIN",
+      "policy": "ai",
+      "value": "connect.facebook.net",
+      "note": "Meta Muse iOS",
+      "id": "4a7cd293-be5d-4361-ad44-ab83a5492020",
+      "enabled": true
+    },
+    {
+      "type": "DOMAIN",
+      "policy": "ai",
+      "value": "nest-static.fbcdn.net",
+      "note": "Meta Muse iOS",
+      "id": "5b8de3a4-cf6e-4472-be55-bc94b65a2121",
+      "enabled": true
+    },
+    {
+      "type": "DOMAIN",
+      "policy": "ai",
+      "value": "meta-ohttp-config-prod.fastly-edge.com",
+      "note": "Meta Muse iOS",
+      "id": "6c9ef4b5-d07f-4583-cf66-cda5c76b2222",
+      "enabled": true
+    },
+    {
+      "type": "DOMAIN",
+      "policy": "ai",
+      "value": "meta-ohttp-relay-prod.fastly-edge.com",
+      "note": "Meta Muse iOS",
+      "id": "7daf05c6-e180-4694-d077-deb6d87c2323",
+      "enabled": true
+    },
+    {
+      "type": "DOMAIN",
+      "policy": "ai",
+      "value": "meta.hpke-keys.privacy-gateway.cloudflare.com",
+      "note": "Meta Muse iOS",
+      "id": "8eb016d7-f291-47a5-e188-efc7e98d2424",
+      "enabled": true
+    },
+    {
+      "type": "DOMAIN",
+      "policy": "ai",
+      "value": "meta.privacy-gateway.cloudflare.com",
+      "note": "Meta Muse iOS",
+      "id": "9fc127e8-03a2-48b6-f299-f0d8fa9e2525",
+      "enabled": true
+    },
+    {
+      "type": "DOMAIN",
+      "policy": "ai",
+      "value": "ohttp-gateway.atmeta.com",
+      "note": "Meta Muse iOS",
+      "id": "a0d238f9-14b3-49c7-83aa-01e90baf2626",
+      "enabled": true
     },
     {
       "type": "DOMAIN-SUFFIX",
@@ -144,5 +341,5 @@
       "enabled": true
     }
   ],
-  "updatedAt": "2026-11-23T15:27:24.678Z"
+  "updatedAt": "2026-12-11T18:55:00.000Z"
 }

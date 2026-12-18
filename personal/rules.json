@@ -339,7 +339,15 @@
       "note": "",
       "id": "9ecca7d2-5355-4c1f-80ac-5542506c8802",
       "enabled": true
+    },
+    {
+      "type": "DOMAIN-SUFFIX",
+      "policy": "proxy",
+      "value": "digvps.com",
+      "note": "",
+      "id": "931f71fd-fac2-4bab-8318-d169c7ac9c27",
+      "enabled": true
     }
   ],
-  "updatedAt": "2026-12-11T18:55:00.000Z"
+  "updatedAt": "2026-12-18T08:27:54.043Z"
 }

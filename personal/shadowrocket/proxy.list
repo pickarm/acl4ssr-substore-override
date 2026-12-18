@@ -1,5 +1,4 @@
 # Personal rules: shadowrocket/PROXY. Managed by Rule Desk.
-DOMAIN-KEYWORD,cloudflare
 DOMAIN-SUFFIX,cloudflare.com
 DOMAIN-SUFFIX,hwdns.net
 DOMAIN-SUFFIX,chatgpt.site

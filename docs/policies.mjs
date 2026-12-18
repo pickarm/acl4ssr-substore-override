@@ -1,19 +1,20 @@
 // Stable IDs are shared by the editor and generators. Labels are actual client groups.
 export const LOON = {
-  direct:'DIRECT',proxy:'🌐 国外网站',ai:'🤖 AI平台',reject:'REJECT',
-  media:'🎬 流媒体',telegram:'📲 电报消息',finance:'💳 金融平台',auto:'♻️ 全局优选',
+  reject:'REJECT',direct:'DIRECT',ai:'🤖 AI平台',telegram:'📲 电报消息',
+  finance:'💳 金融平台',media:'🎬 流媒体',proxy:'🌐 国外网站',auto:'♻️ 全局优选',
 };
 export const MIHOMO = {
-  direct:'DIRECT',proxy:'🚀 节点选择',ai:'💬 Ai平台',reject:'REJECT',
-  manual:'🚀 手动切换',auto:'♻️ 自动选择',telegram:'📲 电报消息',
-  youtube:'📹 油管视频',netflix:'🎥 奈飞视频',bahamut:'📺 巴哈姆特',bilibili:'📺 哔哩哔哩',
-  media:'🌍 国外媒体','china-media':'🌏 国内媒体',fcm:'📢 谷歌FCM',bing:'Ⓜ️ 微软Bing',
-  onedrive:'Ⓜ️ 微软云盘',microsoft:'Ⓜ️ 微软服务',apple:'🍎 苹果服务',games:'🎮 游戏平台',
-  netease:'🎶 网易音乐','global-direct':'🎯 全球直连',ads:'🛑 广告拦截',purify:'🍃 应用净化',
-  fallback:'🐟 漏网之鱼',hk:'🇭🇰 香港节点',jp:'🇯🇵 日本节点',us:'🇺🇲 美国节点',
-  tw:'🇨🇳 台湾节点',sg:'🇸🇬 狮城节点',kr:'🇰🇷 韩国节点','netflix-nodes':'🎥 奈飞节点',
+  reject:'REJECT',ads:'🛑 广告拦截',purify:'🍃 应用净化',
+  direct:'DIRECT','global-direct':'🎯 全球直连',
+  hk:'🇭🇰 香港节点',jp:'🇯🇵 日本节点',us:'🇺🇲 美国节点',tw:'🇨🇳 台湾节点',
+  sg:'🇸🇬 狮城节点',kr:'🇰🇷 韩国节点','netflix-nodes':'🎥 奈飞节点',
+  ai:'💬 Ai平台',telegram:'📲 电报消息',youtube:'📹 油管视频',netflix:'🎥 奈飞视频',
+  bahamut:'📺 巴哈姆特',bilibili:'📺 哔哩哔哩',media:'🌍 国外媒体','china-media':'🌏 国内媒体',
+  fcm:'📢 谷歌FCM',bing:'Ⓜ️ 微软Bing',onedrive:'Ⓜ️ 微软云盘',microsoft:'Ⓜ️ 微软服务',
+  apple:'🍎 苹果服务',games:'🎮 游戏平台',netease:'🎶 网易音乐',
+  proxy:'🚀 节点选择',auto:'♻️ 自动选择',manual:'🚀 手动切换',fallback:'🐟 漏网之鱼',
 };
-export const SHADOWROCKET = {direct:'DIRECT',proxy:'PROXY',reject:'REJECT'};
+export const SHADOWROCKET = {reject:'REJECT',direct:'DIRECT',proxy:'PROXY'};
 export const CLIENTS={loon:LOON,mihomo:MIHOMO,shadowrocket:SHADOWROCKET};
 const definitions = [
   ['direct','直连','基础','direct','direct'],['proxy','代理 / 国外网站','基础','proxy','proxy'],

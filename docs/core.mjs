@@ -1,8 +1,25 @@
-import {POLICIES,CLIENTS,LOON,MIHOMO,SHADOWROCKET,target,clientListPath} from './policies.mjs?v=20261015-process1';
-export {POLICIES} from './policies.mjs?v=20261015-process1';
+import {POLICIES,CLIENTS,LOON,MIHOMO,SHADOWROCKET,target,clientListPath} from './policies.mjs?v=20261218-v2';
+export {POLICIES} from './policies.mjs?v=20261218-v2';
 export const TYPES = {'DOMAIN-SUFFIX':'域名及子域名',DOMAIN:'精确域名','DOMAIN-KEYWORD':'域名关键词','IP-CIDR':'IPv4 网段','IP-CIDR6':'IPv6 网段','PROCESS-NAME':'进程名称（Clash / Mihomo）'};
 export const REPO = 'pickarm/acl4ssr-substore-override';
 export const RAW = `https://raw.githubusercontent.com/${REPO}/main/personal`;
+export const LIVE_RAW = 'https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules';
+export function extractRuleInput(rawValue, type = 'DOMAIN-SUFFIX') {
+  const trimmed = String(rawValue ?? '').trim();
+  if (!['DOMAIN', 'DOMAIN-SUFFIX'].includes(type) || !trimmed) return { value: trimmed, extracted: false };
+  if (/[\s,\r\n@]/.test(trimmed) || !/(?::\/\/|[/?#:])/.test(trimmed)) return { value: trimmed, extracted: false };
+  try {
+    const candidate = /^[a-z][a-z0-9+.-]*:\/\//i.test(trimmed) ? trimmed : `https://${trimmed}`;
+    const u = new URL(candidate);
+    if (u.username || u.password) return { value: trimmed, extracted: false };
+    const host = u.hostname.toLowerCase().replace(/\.$/, '');
+    if (!host || !host.includes('.') || /^\d+(?:\.\d+){3}$/.test(host)) return { value: trimmed, extracted: false };
+    if (!host.split('.').every(x => /^[a-z0-9](?:[a-z0-9-]*[a-z0-9])?$/.test(x))) return { value: trimmed, extracted: false };
+    return host !== trimmed.toLowerCase() ? { value: host, extracted: true } : { value: trimmed, extracted: false };
+  } catch {
+    return { value: trimmed, extracted: false };
+  }
+}
 export function normalize(input) {
   const r = {...input};
   if (!Object.hasOwn(POLICIES,r.policy) || !Object.hasOwn(TYPES,r.type)) throw Error('请选择有效的匹配方式和策略');
@@ -50,11 +67,15 @@ export function validate(doc) {
 export function appliesTo(rule,client){return rule.type!=='PROCESS-NAME'||client==='mihomo';}
 export function ruleLine(r){return `${r.type},${r.value}${r.type.startsWith('IP-')?',no-resolve':''}`;}
 export function overlaps(doc){
-  const warnings=[];const rules=doc.rules.filter(r=>r.enabled);
+  const warnings=[];const seen=new Set();const rules=doc.rules.filter(r=>r.enabled);
+  const covers=(x,y)=>{
+    if(x.type==='DOMAIN-SUFFIX'&&['DOMAIN','DOMAIN-SUFFIX'].includes(y.type))return y.value===x.value||y.value.endsWith('.'+x.value);
+    if(x.type==='DOMAIN-KEYWORD'&&y.type.startsWith('DOMAIN'))return y.value.includes(x.value);
+    return false;
+  };
   for(let i=0;i<rules.length;i++)for(let j=i+1;j<rules.length;j++){
     const a=rules[i],b=rules[j];if(Object.keys(CLIENTS).every(c=>target(a,c)===target(b,c)))continue;
-    const covers=(x,y)=>x.type==='DOMAIN-SUFFIX'&&['DOMAIN','DOMAIN-SUFFIX'].includes(y.type)&&(y.value===x.value||y.value.endsWith('.'+x.value));
-    if(covers(a,b)||covers(b,a))warnings.push(`${a.value} 与 ${b.value} 的匹配范围重叠，策略不同`);
+    if(covers(a,b)||covers(b,a)){const msg=`${a.value} 与 ${b.value} 的匹配范围重叠，策略不同`;if(!seen.has(msg)){seen.add(msg);warnings.push(msg);}}
   }
   return warnings;
 }
@@ -66,8 +87,8 @@ export function files(doc){
   // Keep the four v1 URLs usable for previously configured clients. Fine-grained
   // routing requires the one-time v2 subscription migration shown in the editor.
   for(const id of ['direct','proxy','ai','reject'])list(`personal/${id}.list`,doc.rules.filter(r=>r.enabled&&appliesTo(r,'loon')&&(LOON[target(r,'loon')]==='DIRECT'?'direct':target(r,'loon')==='ai'?'ai':target(r,'loon')==='reject'?'reject':'proxy')===id),`legacy/${id}`);
-  output['personal/loon-snippet.conf']='# Replace the four old PERSONAL subscriptions with these eight entries.\n# Keep all ordinary subscriptions and private nodes. Add before ordinary Remote Rule entries.\n[Remote Rule]\n'+Object.entries(LOON).map(([id,label])=>`${RAW}/loon/${id}.list, policy=${label}, tag=个人${label}, enabled=true`).join('\n')+'\n';
-  output['personal/shadowrocket-snippet.conf']='# Merge these entries into the TOP of your existing [Rule] section.\n# Replace PROXY with an existing proxy group if needed. This is NOT a full config.\n[Rule]\n'+Object.entries(SHADOWROCKET).map(([id,label])=>`RULE-SET,${RAW}/shadowrocket/${id}.list,${label}`).join('\n')+'\n';
+  output['personal/loon-snippet.conf']=`# Replace old PERSONAL subscriptions with these eight entries (live uncached URLs).\n# Fallback prefix if needed: ${RAW}\n# Keep all ordinary subscriptions and private nodes. Add before ordinary Remote Rule entries.\n[Remote Rule]\n`+Object.entries(LOON).map(([id,label])=>`${LIVE_RAW}/loon/${id}.list, policy=${label}, tag=个人${label}, enabled=true`).join('\n')+'\n';
+  output['personal/shadowrocket-snippet.conf']=`# Merge these entries into the TOP of your existing [Rule] section (live uncached URLs).\n# Fallback prefix if needed: ${RAW}\n# Replace PROXY with an existing proxy group if needed. This is NOT a full config.\n[Rule]\n`+Object.entries(SHADOWROCKET).map(([id,label])=>`RULE-SET,${LIVE_RAW}/shadowrocket/${id}.list,${label}`).join('\n')+'\n';
   output['personal/loon-geoip.list']='# Loon GeoIP fallback: place AFTER ordinary remote rules.\nGEOIP,CN\n';
   return output;
 }

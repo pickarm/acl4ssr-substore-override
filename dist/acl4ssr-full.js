@@ -258,263 +258,270 @@ const RULE_PROVIDERS = {
     "path": "./ruleset/Download_60a8ec99.list",
     "interval": 86400
   },
-  "personal-direct": {
-    "type": "http",
-    "behavior": "classical",
-    "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/direct.list",
-    "path": "./ruleset/personal-direct.list",
-    "interval": 3600
-  },
-  "personal-proxy": {
-    "type": "http",
-    "behavior": "classical",
-    "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/proxy.list",
-    "path": "./ruleset/personal-proxy.list",
-    "interval": 3600
-  },
-  "personal-ai": {
-    "type": "http",
-    "behavior": "classical",
-    "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/ai.list",
-    "path": "./ruleset/personal-ai.list",
-    "interval": 3600
-  },
   "personal-reject": {
     "type": "http",
     "behavior": "classical",
     "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/reject.list",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/reject.list",
     "path": "./ruleset/personal-reject.list",
-    "interval": 3600
-  },
-  "personal-manual": {
-    "type": "http",
-    "behavior": "classical",
-    "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/manual.list",
-    "path": "./ruleset/personal-manual.list",
-    "interval": 3600
-  },
-  "personal-auto": {
-    "type": "http",
-    "behavior": "classical",
-    "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/auto.list",
-    "path": "./ruleset/personal-auto.list",
-    "interval": 3600
-  },
-  "personal-telegram": {
-    "type": "http",
-    "behavior": "classical",
-    "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/telegram.list",
-    "path": "./ruleset/personal-telegram.list",
-    "interval": 3600
-  },
-  "personal-youtube": {
-    "type": "http",
-    "behavior": "classical",
-    "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/youtube.list",
-    "path": "./ruleset/personal-youtube.list",
-    "interval": 3600
-  },
-  "personal-netflix": {
-    "type": "http",
-    "behavior": "classical",
-    "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/netflix.list",
-    "path": "./ruleset/personal-netflix.list",
-    "interval": 3600
-  },
-  "personal-bahamut": {
-    "type": "http",
-    "behavior": "classical",
-    "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/bahamut.list",
-    "path": "./ruleset/personal-bahamut.list",
-    "interval": 3600
-  },
-  "personal-bilibili": {
-    "type": "http",
-    "behavior": "classical",
-    "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/bilibili.list",
-    "path": "./ruleset/personal-bilibili.list",
-    "interval": 3600
-  },
-  "personal-media": {
-    "type": "http",
-    "behavior": "classical",
-    "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/media.list",
-    "path": "./ruleset/personal-media.list",
-    "interval": 3600
-  },
-  "personal-china-media": {
-    "type": "http",
-    "behavior": "classical",
-    "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/china-media.list",
-    "path": "./ruleset/personal-china-media.list",
-    "interval": 3600
-  },
-  "personal-fcm": {
-    "type": "http",
-    "behavior": "classical",
-    "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/fcm.list",
-    "path": "./ruleset/personal-fcm.list",
-    "interval": 3600
-  },
-  "personal-bing": {
-    "type": "http",
-    "behavior": "classical",
-    "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/bing.list",
-    "path": "./ruleset/personal-bing.list",
-    "interval": 3600
-  },
-  "personal-onedrive": {
-    "type": "http",
-    "behavior": "classical",
-    "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/onedrive.list",
-    "path": "./ruleset/personal-onedrive.list",
-    "interval": 3600
-  },
-  "personal-microsoft": {
-    "type": "http",
-    "behavior": "classical",
-    "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/microsoft.list",
-    "path": "./ruleset/personal-microsoft.list",
-    "interval": 3600
-  },
-  "personal-apple": {
-    "type": "http",
-    "behavior": "classical",
-    "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/apple.list",
-    "path": "./ruleset/personal-apple.list",
-    "interval": 3600
-  },
-  "personal-games": {
-    "type": "http",
-    "behavior": "classical",
-    "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/games.list",
-    "path": "./ruleset/personal-games.list",
-    "interval": 3600
-  },
-  "personal-netease": {
-    "type": "http",
-    "behavior": "classical",
-    "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/netease.list",
-    "path": "./ruleset/personal-netease.list",
-    "interval": 3600
-  },
-  "personal-global-direct": {
-    "type": "http",
-    "behavior": "classical",
-    "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/global-direct.list",
-    "path": "./ruleset/personal-global-direct.list",
-    "interval": 3600
+    "interval": 300
   },
   "personal-ads": {
     "type": "http",
     "behavior": "classical",
     "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/ads.list",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/ads.list",
     "path": "./ruleset/personal-ads.list",
-    "interval": 3600
+    "interval": 300
   },
   "personal-purify": {
     "type": "http",
     "behavior": "classical",
     "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/purify.list",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/purify.list",
     "path": "./ruleset/personal-purify.list",
-    "interval": 3600
+    "interval": 300
   },
-  "personal-fallback": {
+  "personal-direct": {
     "type": "http",
     "behavior": "classical",
     "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/fallback.list",
-    "path": "./ruleset/personal-fallback.list",
-    "interval": 3600
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/direct.list",
+    "path": "./ruleset/personal-direct.list",
+    "interval": 300
+  },
+  "personal-global-direct": {
+    "type": "http",
+    "behavior": "classical",
+    "format": "text",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/global-direct.list",
+    "path": "./ruleset/personal-global-direct.list",
+    "interval": 300
   },
   "personal-hk": {
     "type": "http",
     "behavior": "classical",
     "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/hk.list",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/hk.list",
     "path": "./ruleset/personal-hk.list",
-    "interval": 3600
+    "interval": 300
   },
   "personal-jp": {
     "type": "http",
     "behavior": "classical",
     "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/jp.list",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/jp.list",
     "path": "./ruleset/personal-jp.list",
-    "interval": 3600
+    "interval": 300
   },
   "personal-us": {
     "type": "http",
     "behavior": "classical",
     "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/us.list",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/us.list",
     "path": "./ruleset/personal-us.list",
-    "interval": 3600
+    "interval": 300
   },
   "personal-tw": {
     "type": "http",
     "behavior": "classical",
     "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/tw.list",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/tw.list",
     "path": "./ruleset/personal-tw.list",
-    "interval": 3600
+    "interval": 300
   },
   "personal-sg": {
     "type": "http",
     "behavior": "classical",
     "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/sg.list",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/sg.list",
     "path": "./ruleset/personal-sg.list",
-    "interval": 3600
+    "interval": 300
   },
   "personal-kr": {
     "type": "http",
     "behavior": "classical",
     "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/kr.list",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/kr.list",
     "path": "./ruleset/personal-kr.list",
-    "interval": 3600
+    "interval": 300
   },
   "personal-netflix-nodes": {
     "type": "http",
     "behavior": "classical",
     "format": "text",
-    "url": "https://raw.githubusercontent.com/pickarm/acl4ssr-substore-override/main/personal/mihomo/netflix-nodes.list",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/netflix-nodes.list",
     "path": "./ruleset/personal-netflix-nodes.list",
-    "interval": 3600
+    "interval": 300
+  },
+  "personal-ai": {
+    "type": "http",
+    "behavior": "classical",
+    "format": "text",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/ai.list",
+    "path": "./ruleset/personal-ai.list",
+    "interval": 300
+  },
+  "personal-telegram": {
+    "type": "http",
+    "behavior": "classical",
+    "format": "text",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/telegram.list",
+    "path": "./ruleset/personal-telegram.list",
+    "interval": 300
+  },
+  "personal-youtube": {
+    "type": "http",
+    "behavior": "classical",
+    "format": "text",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/youtube.list",
+    "path": "./ruleset/personal-youtube.list",
+    "interval": 300
+  },
+  "personal-netflix": {
+    "type": "http",
+    "behavior": "classical",
+    "format": "text",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/netflix.list",
+    "path": "./ruleset/personal-netflix.list",
+    "interval": 300
+  },
+  "personal-bahamut": {
+    "type": "http",
+    "behavior": "classical",
+    "format": "text",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/bahamut.list",
+    "path": "./ruleset/personal-bahamut.list",
+    "interval": 300
+  },
+  "personal-bilibili": {
+    "type": "http",
+    "behavior": "classical",
+    "format": "text",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/bilibili.list",
+    "path": "./ruleset/personal-bilibili.list",
+    "interval": 300
+  },
+  "personal-media": {
+    "type": "http",
+    "behavior": "classical",
+    "format": "text",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/media.list",
+    "path": "./ruleset/personal-media.list",
+    "interval": 300
+  },
+  "personal-china-media": {
+    "type": "http",
+    "behavior": "classical",
+    "format": "text",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/china-media.list",
+    "path": "./ruleset/personal-china-media.list",
+    "interval": 300
+  },
+  "personal-fcm": {
+    "type": "http",
+    "behavior": "classical",
+    "format": "text",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/fcm.list",
+    "path": "./ruleset/personal-fcm.list",
+    "interval": 300
+  },
+  "personal-bing": {
+    "type": "http",
+    "behavior": "classical",
+    "format": "text",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/bing.list",
+    "path": "./ruleset/personal-bing.list",
+    "interval": 300
+  },
+  "personal-onedrive": {
+    "type": "http",
+    "behavior": "classical",
+    "format": "text",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/onedrive.list",
+    "path": "./ruleset/personal-onedrive.list",
+    "interval": 300
+  },
+  "personal-microsoft": {
+    "type": "http",
+    "behavior": "classical",
+    "format": "text",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/microsoft.list",
+    "path": "./ruleset/personal-microsoft.list",
+    "interval": 300
+  },
+  "personal-apple": {
+    "type": "http",
+    "behavior": "classical",
+    "format": "text",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/apple.list",
+    "path": "./ruleset/personal-apple.list",
+    "interval": 300
+  },
+  "personal-games": {
+    "type": "http",
+    "behavior": "classical",
+    "format": "text",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/games.list",
+    "path": "./ruleset/personal-games.list",
+    "interval": 300
+  },
+  "personal-netease": {
+    "type": "http",
+    "behavior": "classical",
+    "format": "text",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/netease.list",
+    "path": "./ruleset/personal-netease.list",
+    "interval": 300
+  },
+  "personal-proxy": {
+    "type": "http",
+    "behavior": "classical",
+    "format": "text",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/proxy.list",
+    "path": "./ruleset/personal-proxy.list",
+    "interval": 300
+  },
+  "personal-auto": {
+    "type": "http",
+    "behavior": "classical",
+    "format": "text",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/auto.list",
+    "path": "./ruleset/personal-auto.list",
+    "interval": 300
+  },
+  "personal-manual": {
+    "type": "http",
+    "behavior": "classical",
+    "format": "text",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/manual.list",
+    "path": "./ruleset/personal-manual.list",
+    "interval": 300
+  },
+  "personal-fallback": {
+    "type": "http",
+    "behavior": "classical",
+    "format": "text",
+    "url": "https://pickarm-rule-desk-auth.lclxy1231.workers.dev/rules/mihomo/fallback.list",
+    "path": "./ruleset/personal-fallback.list",
+    "interval": 300
   }
 };
 
 const RULES = [
-  "RULE-SET,personal-direct,DIRECT",
-  "RULE-SET,personal-proxy,🚀 节点选择",
-  "RULE-SET,personal-ai,💬 Ai平台",
   "RULE-SET,personal-reject,REJECT",
-  "RULE-SET,personal-manual,🚀 手动切换",
-  "RULE-SET,personal-auto,♻️ 自动选择",
+  "RULE-SET,personal-ads,🛑 广告拦截",
+  "RULE-SET,personal-purify,🍃 应用净化",
+  "RULE-SET,personal-direct,DIRECT",
+  "RULE-SET,personal-global-direct,🎯 全球直连",
+  "RULE-SET,personal-hk,🇭🇰 香港节点",
+  "RULE-SET,personal-jp,🇯🇵 日本节点",
+  "RULE-SET,personal-us,🇺🇲 美国节点",
+  "RULE-SET,personal-tw,🇨🇳 台湾节点",
+  "RULE-SET,personal-sg,🇸🇬 狮城节点",
+  "RULE-SET,personal-kr,🇰🇷 韩国节点",
+  "RULE-SET,personal-netflix-nodes,🎥 奈飞节点",
+  "RULE-SET,personal-ai,💬 Ai平台",
   "RULE-SET,personal-telegram,📲 电报消息",
   "RULE-SET,personal-youtube,📹 油管视频",
   "RULE-SET,personal-netflix,🎥 奈飞视频",
@@ -529,17 +536,10 @@ const RULES = [
   "RULE-SET,personal-apple,🍎 苹果服务",
   "RULE-SET,personal-games,🎮 游戏平台",
   "RULE-SET,personal-netease,🎶 网易音乐",
-  "RULE-SET,personal-global-direct,🎯 全球直连",
-  "RULE-SET,personal-ads,🛑 广告拦截",
-  "RULE-SET,personal-purify,🍃 应用净化",
+  "RULE-SET,personal-proxy,🚀 节点选择",
+  "RULE-SET,personal-auto,♻️ 自动选择",
+  "RULE-SET,personal-manual,🚀 手动切换",
   "RULE-SET,personal-fallback,🐟 漏网之鱼",
-  "RULE-SET,personal-hk,🇭🇰 香港节点",
-  "RULE-SET,personal-jp,🇯🇵 日本节点",
-  "RULE-SET,personal-us,🇺🇲 美国节点",
-  "RULE-SET,personal-tw,🇨🇳 台湾节点",
-  "RULE-SET,personal-sg,🇸🇬 狮城节点",
-  "RULE-SET,personal-kr,🇰🇷 韩国节点",
-  "RULE-SET,personal-netflix-nodes,🎥 奈飞节点",
   "RULE-SET,LocalAreaNetwork_acf094a5,🎯 全球直连",
   "RULE-SET,UnBan_0d9969ff,🎯 全球直连",
   "RULE-SET,BanAD_abee8c0e,🛑 广告拦截",

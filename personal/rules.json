@@ -10,14 +10,6 @@
       "enabled": true
     },
     {
-      "type": "DOMAIN-KEYWORD",
-      "value": "cloudflare",
-      "policy": "proxy",
-      "id": "ba996766-3115-4972-83d9-091ac89be303",
-      "enabled": true,
-      "note": ""
-    },
-    {
       "type": "DOMAIN-SUFFIX",
       "value": "cloudflare.com",
       "policy": "proxy",
@@ -349,5 +341,5 @@
       "enabled": true
     }
   ],
-  "updatedAt": "2026-12-18T08:27:54.043Z"
+  "updatedAt": "2026-12-18T08:45:00.000Z"
 }

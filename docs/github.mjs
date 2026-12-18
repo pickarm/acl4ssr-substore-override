@@ -1,8 +1,8 @@
-import {files,REPO,validate} from './core.mjs?v=20261015-process1';
+import {files,REPO,validate} from './core.mjs?v=20261218-v2';
 const BASE=`https://api.github.com/repos/${REPO}`;
 export async function request(path,token,body,method){
   const res=await fetch(BASE+path,{signal:AbortSignal.timeout(20000),method:method||(body?'POST':'GET'),cache:'no-store',headers:{Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28',...(token?{Authorization:`Bearer ${token}`} : {}),...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{})});
-  if(!res.ok){const e=await res.json().catch(()=>({})); throw Error(`${res.status}：${res.status===401?'凭据无效或已过期':res.status===403?'没有写入权限，或 API 请求超过限额':res.status===409||res.status===422?'远程数据已变化，请先备份草稿、重新读取后再保存':e.message||'GitHub 请求失败'}`);}
+  if(!res.ok){const e=await res.json().catch(()=>({})); const err=Error(`${res.status}：${res.status===401?'凭据无效或已过期':res.status===403?'没有写入权限，或 API 请求超过限额':res.status===409||res.status===422?'远程数据已变化，请先备份草稿、重新读取后再保存':e.message||'GitHub 请求失败'}`); err.status=res.status; throw err;}
   return res.json();
 }
 export async function load(token){

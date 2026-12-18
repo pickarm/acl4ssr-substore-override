@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import { mkdir, rm, writeFile } from 'node:fs/promises';
 import './personal.mjs';
-import { RAW as PERSONAL_RAW } from '../docs/core.mjs';
+import { LIVE_RAW as PERSONAL_LIVE_RAW, RAW as PERSONAL_RAW } from '../docs/core.mjs';
 import { MIHOMO } from '../docs/policies.mjs';
 
 const UPSTREAM = 'https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/config/ACL4SSR_Online_Full.ini';
@@ -102,7 +102,7 @@ function buildRules(rulesets) {
   const personalRules = [];
   for (const [key, policy] of Object.entries(MIHOMO)) {
     const name = `personal-${key}`;
-    providers[name] = { type: 'http', behavior: 'classical', format: 'text', url: `${PERSONAL_RAW}/mihomo/${key}.list`, path: `./ruleset/${name}.list`, interval: 3600 };
+    providers[name] = { type: 'http', behavior: 'classical', format: 'text', url: `${PERSONAL_LIVE_RAW}/mihomo/${key}.list`, path: `./ruleset/${name}.list`, interval: 300 };
     personalRules.push(`RULE-SET,${name},${policy}`);
   }
   return { providers, rules: [...personalRules, ...rules], providerSources };
@@ -192,7 +192,7 @@ async function smokeTest(mihomoText, meta, providers) {
   }
   if (meta.rules < 10 || meta.groups < 10 || meta.providers < 5) throw new Error(`Smoke test counts too small: ${JSON.stringify(meta)}`);
   for (const [name, provider] of Object.entries(providers)) {
-    if (name.startsWith('personal-') && provider.url.startsWith(`${PERSONAL_RAW}/`)) continue;
+    if (name.startsWith('personal-') && (provider.url.startsWith(`${PERSONAL_LIVE_RAW}/`) || provider.url.startsWith(`${PERSONAL_RAW}/`))) continue;
     if (!provider.url.startsWith(`${MIRROR_RAW_BASE}/`)) throw new Error(`Provider ${name} is not using repository mirror`);
   }
 }
